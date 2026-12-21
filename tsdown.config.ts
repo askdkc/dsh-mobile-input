@@ -39,7 +39,6 @@ export default defineConfig([
     outExtensions: () => ({ js: '.js' }),
     // Anything the platform does not provide stays inlined; the composer
     // service arrives through `ctx`, never through an import.
-    deps: { neverBundle: ['@deepseek-ai/cordis'] },
     banner: `window.__ModuleLoader__.load({ id: ${id}, factory: (require) => { var module = { exports: {} }; var exports = module.exports;`,
     footer: 'return module.exports; } });',
   },

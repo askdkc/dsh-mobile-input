@@ -31,11 +31,7 @@
     "build": "tsdown",
     "test": "vitest run"
   },
-  "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.2.0-alpha.3"
-  },
   "devDependencies": {
-    "@deepseek-ai/cordis": "^4.2.0-alpha.3",
     "tsdown": "^0.22.2",
     "typescript": "^6.0.3",
     "vitest": "^4.1.11",
