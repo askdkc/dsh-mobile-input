@@ -1,0 +1,44 @@
+{
+  "name": "dsh-touch-enter-plugin",
+  "version": "0.2.0",
+  "description": "Break the line on plain Enter when the page has a touch screen, sending only by the button",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "files": [
+    "lib",
+    "src"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.2.3-alpha.4 || ^0.3.0-alpha.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.2.0-alpha.3"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.2.0-alpha.3",
+    "tsdown": "^0.22.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.11",
+    "jsdom": "^28.0.0"
+  }
+}
